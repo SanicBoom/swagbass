@@ -345,5 +345,367 @@
     "noise_palm_rr3": "noises/noise_palm_rr3.wav",
     "noise_palm_rr4": "noises/noise_palm_rr4.wav",
     "noise_palm_rr5": "noises/noise_palm_rr5.wav"
-  }
+  },
+  "noteMap": [
+    {
+      "note": "A1",
+      "sample": "a1_f_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "A1",
+      "sample": "a1_fff_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "A1",
+      "sample": "a1_p_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "C2",
+      "sample": "c2_f_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "C2",
+      "sample": "c2_fff_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "C2",
+      "sample": "c2_p_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "D#2",
+      "sample": "eb2_f_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "D#2",
+      "sample": "eb2_fff_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "D#2",
+      "sample": "eb2_p_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "F#2",
+      "sample": "gb2_f_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "F#2",
+      "sample": "gb2_fff_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "F#2",
+      "sample": "gb2_p_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "G2",
+      "sample": "g2_f_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "G2",
+      "sample": "g2_fff_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "G2",
+      "sample": "g2_p_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "A2",
+      "sample": "a2_f_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "A2",
+      "sample": "a2_fff_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "A2",
+      "sample": "a2_p_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "C3",
+      "sample": "c3_f_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "C3",
+      "sample": "c3_fff_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "C3",
+      "sample": "c3_p_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "D3",
+      "sample": "d3_f_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "D3",
+      "sample": "d3_fff_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "D3",
+      "sample": "d3_p_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "D#3",
+      "sample": "eb3_f_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "D#3",
+      "sample": "eb3_fff_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "D#3",
+      "sample": "eb3_p_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "F#3",
+      "sample": "gb3_f_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "F#3",
+      "sample": "gb3_fff_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "F#3",
+      "sample": "gb3_p_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "A3",
+      "sample": "a3_f_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "A3",
+      "sample": "a3_fff_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "A3",
+      "sample": "a3_open_f_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "A3",
+      "sample": "a3_open_fff_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "A3",
+      "sample": "a3_open_p_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "A3",
+      "sample": "a3_p_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "C4",
+      "sample": "c4_f_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "C4",
+      "sample": "c4_fff_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "C4",
+      "sample": "c4_p_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "D#4",
+      "sample": "eb4_f_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "D#4",
+      "sample": "eb4_fff_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "D#4",
+      "sample": "eb4_p_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "F#4",
+      "sample": "gb4_f_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "F#4",
+      "sample": "gb4_fff_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "F#4",
+      "sample": "gb4_p_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "A4",
+      "sample": "a4_f_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "A4",
+      "sample": "a4_fff_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "A4",
+      "sample": "a4_p_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "C5",
+      "sample": "c5_f_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "C5",
+      "sample": "c5_fff_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "C5",
+      "sample": "c5_p_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "D#5",
+      "sample": "eb5_f_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "D#5",
+      "sample": "eb5_fff_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "D#5",
+      "sample": "eb5_p_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "F#5",
+      "sample": "gb5_f_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "F#5",
+      "sample": "gb5_fff_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "F#5",
+      "sample": "gb5_p_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "A5",
+      "sample": "a5_f_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "A5",
+      "sample": "a5_fff_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "A5",
+      "sample": "a5_p_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    }
+  ]
 }
